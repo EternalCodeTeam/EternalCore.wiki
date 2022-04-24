@@ -1,1 +1,1 @@
-> * Why EternalCore?
+* Why EternalCore?
