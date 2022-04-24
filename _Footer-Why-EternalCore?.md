@@ -1,1 +1,1 @@
-SOON
+EternalCore is easy to install!
