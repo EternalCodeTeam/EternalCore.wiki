@@ -13,7 +13,7 @@ After placing the JAR file in the plugin folder, restart the Minecraft server. T
 Download the latest version of EternalCore from the project website.
 
 ### Step 2: Replace the old version with the JAR file of the latest version. 
-After downloading the JAR file of the latest version of EternalCore, place it in the "plugins" folder on your Minecraft server.
+After downloading the JAR file of the latest version of EternalCore, place it in the `plugins` folder on your Minecraft server.
 
 ### Step 3: Restart your Minecraft server
 After placing the JAR file in the plugins folder, restart your Minecraft server. The new version of the EternalCore plugin should be automatically loaded by the server.
