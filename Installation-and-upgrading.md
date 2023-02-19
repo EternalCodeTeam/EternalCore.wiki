@@ -9,10 +9,10 @@ After placing the JAR file in the plugin folder, restart the Minecraft server. T
 # Upgrading
 📝 **Note**: Before starting the upgrade, make sure you back up your EternalCore plugin configuration to avoid potential configuration conflicts.
 
-### Step 1: Download the latest version of the plugin
+### Step 1: Download the latest version of the plugin ⬇
 Download the latest version of EternalCore from the project website.
 
-### Step 2: Replace the old version with the JAR file of the latest version.
+### Step 2: Replace the old version with the JAR file of the latest version. 
 After downloading the JAR file of the latest version of EternalCore, place it in the "plugins" folder on your Minecraft server.
 
 ### Step 3: Restart your Minecraft server
