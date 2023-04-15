@@ -1,1 +1,1 @@
-Welcome to the EternalCore wiki!
+Wiki: https://docs.eternalcode.pl/
